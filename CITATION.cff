@@ -1,10 +1,17 @@
 cff-version: 1.2.0
-message: "Please cite AS-MVSPD and its manuscript. Add the version-specific archive DOI after deposition."
+message: "Please cite this software and the associated manuscript."
 title: "AS-MVSPD: Adaptive Sparse Multi-View Stable Paired Differential Detection"
 type: software
 version: 0.1.0
+doi: "10.5281/zenodo.24052965"
+repository-code: "https://github.com/JChengPro/AS-MVSPD"
+license: MIT
 authors:
-  - name: "Ren Han"
-  - name: "Jiancheng"
-  - name: "Mengya Fan"
-  - name: "Qiang Wang"
+  - family-names: Han
+    given-names: Ren
+  - family-names: Cheng
+    given-names: Jian
+  - family-names: Fan
+    given-names: Mengya
+  - family-names: Wang
+    given-names: Qiang
