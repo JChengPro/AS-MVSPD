@@ -93,12 +93,16 @@ file hashes and adaptation notes are recorded in
 
 ## Release and citation
 
-Version: `0.1.0`.
+AS-MVSPD version 0.1.0 is distributed under the MIT License.
+The software release is archived in Zenodo:
+https://doi.org/10.5281/zenodo.24052965.
 
-Source code: https://github.com/JChengPro/AS-MVSPD
+Raw fecal shotgun metagenomic reads have been deposited
+in the NCBI Sequence Read Archive under BioProject PRJNA1558105.
 
-The software is distributed under the MIT License; see [LICENSE](LICENSE).
+Raw LC-MS metabolomics data, abundance tables, processed
+paired-difference matrices, sample metadata, statistical results,
+and figure-source tables are deposited in Zenodo:
+https://doi.org/10.5281/zenodo.24053067.
 
-Raw rat metagenomic reads are deposited under NCBI BioProject PRJNA1558105, with public release scheduled for 14 November 2026. Raw metabolomics data, provider feature tables, processed metabolite matrices and sample metadata are available at https://doi.org/10.5281/zenodo.24049115.
-
-The software archive DOI will be added after the first GitHub release is archived by Zenodo.
+Access to the Zenodo files is currently restricted.
